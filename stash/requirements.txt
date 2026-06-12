@@ -1,0 +1,11 @@
+streamlit>=1.40          # 1.40+ for st.image(use_container_width=...)
+numpy
+sentence-transformers     # free local embeddings (all-MiniLM-L6-v2)
+pinecone                  # vector store (set PINECONE_API_KEY in .env)
+pytesseract               # OCR for screenshots — ALSO needs the tesseract binary:
+pillow                    #   macOS: brew install tesseract
+                          #   Ubuntu/Debian: sudo apt-get install tesseract-ocr
+                          #   Windows: install the UB-Mannheim build
+
+# Optional:
+# trafilatura               # fetch full article text when importing bookmarks
